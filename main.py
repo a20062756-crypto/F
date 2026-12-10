@@ -25,7 +25,8 @@ WEBHOOK_SECRET = os.getenv("WEBHOOK_SECRET", "").strip()
 PORT = int(os.getenv("PORT", "10000"))
 DB_PATH = os.getenv("DB_PATH", "bot.sqlite3")
 
-if not BOT_TOKEN: 8696084954:AAEclhu6CdAvfql2PjcQM-O5y2OKB7NtPdw
+if not BOT_TOKEN:
+    raise RuntimeError("BOT_TOKEN is not set")
     raise RuntimeError("Set BOT_TOKEN in Render Environment.")
 if not WEBHOOK_BASE_URL:
     raise RuntimeError("Set WEBHOOK_BASE_URL in Render Environment, e.g. https://your-service.onrender.com")
